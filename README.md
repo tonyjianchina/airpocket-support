@@ -2,7 +2,7 @@
 
 AirPocket 在 iPhone 和 Mac 之间双向传送图片、文字和链接，优先使用局域网加密直传。
 
-[Mac 版下载与配对指南](https://studio.zhengjian.me/airpocket/) · [常见问题](https://studio.zhengjian.me/airpocket/support/) · [隐私政策](https://studio.zhengjian.me/airpocket/privacy) · [使用条款](https://studio.zhengjian.me/airpocket/terms)
+[Mac 版下载与配对指南](https://studio.c6silab.com/airpocket/) · [常见问题](https://studio.c6silab.com/airpocket/support/) · [隐私政策](https://studio.c6silab.com/airpocket/privacy) · [使用条款](https://studio.c6silab.com/airpocket/terms)
 
 ## 如何反馈
 
